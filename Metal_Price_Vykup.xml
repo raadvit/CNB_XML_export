@@ -1,5 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
-<precious_metals type="vykup" generated="2026-12-23T14:02:09.605183+00:00">
+<precious_metals type="vykup" generated="2026-12-23T14:16:04.597077+00:00">
+<metal name="gold">
+<weight unit="g" value="1">2 539</weight>
+<weight unit="g" value="1.244">3 159</weight>
+<weight unit="g" value="1.555">3 948</weight>
+<weight unit="g" value="2">5 078</weight>
+<weight unit="g" value="3.11">7 896</weight>
+<weight unit="g" value="5">12 695</weight>
+<weight unit="g" value="6.22">15 793</weight>
+<weight unit="g" value="7.78">19 754</weight>
+<weight unit="g" value="10">25 390</weight>
+<weight unit="g" value="15.552">39 487</weight>
+<weight unit="g" value="20">50 780</weight>
+<weight unit="g" value="31.1035">78 973</weight>
+<weight unit="g" value="50">126 951</weight>
+<weight unit="g" value="100">253 902</weight>
+<weight unit="g" value="250">634 756</weight>
+<weight unit="g" value="500">1 269 512</weight>
+<weight unit="g" value="777.5875">1 974 313</weight>
+<weight unit="g" value="1000">2 539 024</weight>
+<weight unit="g" value="3110.35">7 897 254</weight>
+<weight unit="g" value="15551.75">39 486 269</weight>
+</metal>
 <metal name="silver">
 <weight unit="g" value="1">26</weight>
 <weight unit="g" value="1.244">32</weight>
@@ -9,83 +31,61 @@
 <weight unit="g" value="5">128</weight>
 <weight unit="g" value="6.22">160</weight>
 <weight unit="g" value="7.78">200</weight>
-<weight unit="g" value="10">257</weight>
+<weight unit="g" value="10">256</weight>
 <weight unit="g" value="15.552">399</weight>
 <weight unit="g" value="20">513</weight>
 <weight unit="g" value="31.1035">798</weight>
-<weight unit="g" value="50">1 283</weight>
-<weight unit="g" value="100">2 566</weight>
-<weight unit="g" value="250">6 414</weight>
-<weight unit="g" value="500">12 828</weight>
-<weight unit="g" value="777.5875">19 950</weight>
-<weight unit="g" value="1000">25 657</weight>
-<weight unit="g" value="3110.35">79 801</weight>
-<weight unit="g" value="15551.75">399 007</weight>
-</metal>
-<metal name="gold">
-<weight unit="g" value="1">2 540</weight>
-<weight unit="g" value="1.244">3 160</weight>
-<weight unit="g" value="1.555">3 950</weight>
-<weight unit="g" value="2">5 081</weight>
-<weight unit="g" value="3.11">7 900</weight>
-<weight unit="g" value="5">12 702</weight>
-<weight unit="g" value="6.22">15 801</weight>
-<weight unit="g" value="7.78">19 764</weight>
-<weight unit="g" value="10">25 403</weight>
-<weight unit="g" value="15.552">39 507</weight>
-<weight unit="g" value="20">50 806</weight>
-<weight unit="g" value="31.1035">79 012</weight>
-<weight unit="g" value="50">127 015</weight>
-<weight unit="g" value="100">254 031</weight>
-<weight unit="g" value="250">635 076</weight>
-<weight unit="g" value="500">1 270 153</weight>
-<weight unit="g" value="777.5875">1 975 309</weight>
-<weight unit="g" value="1000">2 540 305</weight>
-<weight unit="g" value="3110.35">7 901 238</weight>
-<weight unit="g" value="15551.75">39 506 189</weight>
+<weight unit="g" value="50">1 282</weight>
+<weight unit="g" value="100">2 565</weight>
+<weight unit="g" value="250">6 412</weight>
+<weight unit="g" value="500">12 824</weight>
+<weight unit="g" value="777.5875">19 943</weight>
+<weight unit="g" value="1000">25 647</weight>
+<weight unit="g" value="3110.35">79 772</weight>
+<weight unit="g" value="15551.75">398 858</weight>
 </metal>
 <metal name="platinum">
-<weight unit="g" value="1">878</weight>
-<weight unit="g" value="1.244">1 092</weight>
-<weight unit="g" value="1.555">1 365</weight>
-<weight unit="g" value="2">1 756</weight>
-<weight unit="g" value="3.11">2 731</weight>
-<weight unit="g" value="5">4 390</weight>
-<weight unit="g" value="6.22">5 461</weight>
-<weight unit="g" value="7.78">6 831</weight>
-<weight unit="g" value="10">8 780</weight>
-<weight unit="g" value="15.552">13 655</weight>
-<weight unit="g" value="20">17 561</weight>
-<weight unit="g" value="31.1035">27 310</weight>
-<weight unit="g" value="50">43 902</weight>
-<weight unit="g" value="100">87 804</weight>
-<weight unit="g" value="250">219 510</weight>
-<weight unit="g" value="500">439 019</weight>
-<weight unit="g" value="777.5875">682 752</weight>
-<weight unit="g" value="1000">878 038</weight>
-<weight unit="g" value="3110.35">2 731 007</weight>
-<weight unit="g" value="15551.75">13 655 035</weight>
+<weight unit="g" value="1">877</weight>
+<weight unit="g" value="1.244">1 091</weight>
+<weight unit="g" value="1.555">1 364</weight>
+<weight unit="g" value="2">1 754</weight>
+<weight unit="g" value="3.11">2 727</weight>
+<weight unit="g" value="5">4 385</weight>
+<weight unit="g" value="6.22">5 455</weight>
+<weight unit="g" value="7.78">6 823</weight>
+<weight unit="g" value="10">8 770</weight>
+<weight unit="g" value="15.552">13 639</weight>
+<weight unit="g" value="20">17 540</weight>
+<weight unit="g" value="31.1035">27 278</weight>
+<weight unit="g" value="50">43 850</weight>
+<weight unit="g" value="100">87 700</weight>
+<weight unit="g" value="250">219 249</weight>
+<weight unit="g" value="500">438 498</weight>
+<weight unit="g" value="777.5875">681 942</weight>
+<weight unit="g" value="1000">876 997</weight>
+<weight unit="g" value="3110.35">2 727 767</weight>
+<weight unit="g" value="15551.75">13 638 835</weight>
 </metal>
 <metal name="palladium">
-<weight unit="g" value="1">586</weight>
-<weight unit="g" value="1.244">729</weight>
-<weight unit="g" value="1.555">911</weight>
-<weight unit="g" value="2">1 171</weight>
-<weight unit="g" value="3.11">1 822</weight>
-<weight unit="g" value="5">2 929</weight>
-<weight unit="g" value="6.22">3 643</weight>
-<weight unit="g" value="7.78">4 557</weight>
-<weight unit="g" value="10">5 857</weight>
-<weight unit="g" value="15.552">9 109</weight>
-<weight unit="g" value="20">11 715</weight>
-<weight unit="g" value="31.1035">18 219</weight>
-<weight unit="g" value="50">29 287</weight>
-<weight unit="g" value="100">58 574</weight>
-<weight unit="g" value="250">146 436</weight>
-<weight unit="g" value="500">292 871</weight>
-<weight unit="g" value="777.5875">455 466</weight>
-<weight unit="g" value="1000">585 743</weight>
-<weight unit="g" value="3110.35">1 821 865</weight>
-<weight unit="g" value="15551.75">9 109 327</weight>
+<weight unit="g" value="1">587</weight>
+<weight unit="g" value="1.244">730</weight>
+<weight unit="g" value="1.555">913</weight>
+<weight unit="g" value="2">1 174</weight>
+<weight unit="g" value="3.11">1 825</weight>
+<weight unit="g" value="5">2 935</weight>
+<weight unit="g" value="6.22">3 651</weight>
+<weight unit="g" value="7.78">4 567</weight>
+<weight unit="g" value="10">5 870</weight>
+<weight unit="g" value="15.552">9 128</weight>
+<weight unit="g" value="20">11 739</weight>
+<weight unit="g" value="31.1035">18 256</weight>
+<weight unit="g" value="50">29 348</weight>
+<weight unit="g" value="100">58 695</weight>
+<weight unit="g" value="250">146 738</weight>
+<weight unit="g" value="500">293 477</weight>
+<weight unit="g" value="777.5875">456 408</weight>
+<weight unit="g" value="1000">586 954</weight>
+<weight unit="g" value="3110.35">1 825 632</weight>
+<weight unit="g" value="15551.75">9 128 159</weight>
 </metal>
 </precious_metals>
